@@ -1,0 +1,6 @@
+{
+  "name": "ThermoHouse Industrial IoT - ESP32 Monitor",
+  "description": "Dashboard industrial dark mode para monitoramento térmico ESP32 e controle de cooler (UNASP), com gauges, gráficos de telemetria e modo híbrido.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
